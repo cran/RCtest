@@ -112,6 +112,28 @@ statistics across four error metrics (MSE, MAE, MASE).
   \item \strong{MASE:} Mean Absolute Scaled Error.
 }
 }
+\examples{
+\donttest{
+data(metals)
+ds_name           <- "Dataset1"
+realizations_list <- list(Dataset1 = metals[, ncol(metals)])
+prep_list         <- list(Dataset1 = list(R_start = 0))
+forecasts_list    <- list(list(NULL, NULL, metals))
+names(forecasts_list) <- ds_name
+
+res <- run_comprehensive_erc_analysis(
+  data_list_prepared = prep_list,
+  mods_matrix        = matrix(0),
+  alpha_grid         = c(0.05),
+  window_size        = 20,
+  y_hat_all          = forecasts_list,
+  y_raw              = realizations_list,
+  n_boot             = 99,
+  n_crps_samples     = 5
+)
+print(res$aggregate_results$Dataset1$White_Reality_Check_MSE)
+}
+}
 \references{
 Davidson, R., & MacKinnon, J. G. (2000).
 Bootstrap tests: How many bootstraps?
