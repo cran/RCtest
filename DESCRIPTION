@@ -23,12 +23,13 @@ Description: Implements a comprehensive suite of statistical tests for
     West, 1987) <doi:10.2307/1913610>, and Moving Block Bootstrap
     resampling (Kunsch, 1989) <doi:10.1214/aos/1176347265>.
 Imports: ggplot2, gridExtra, ggrepel, rlang, stats
+Suggests: testthat
 Encoding: UTF-8
 LazyData: true
 Note: This research was funded in whole by National Science Centre,
         Poland, grant number 2022/45/B/HS4/00510.
 RoxygenNote: 7.3.3
-Version: 1.1
+Version: 1.2
 License: GPL-3
 NeedsCompilation: no
 Author: Joanna Jedrzejewska [aut, cre] (Faculty of Economic Sciences,
@@ -37,7 +38,7 @@ Author: Joanna Jedrzejewska [aut, cre] (Faculty of Economic Sciences,
     Warsaw, Poland)
 Maintainer: Joanna Jedrzejewska <j.jedrzejewska3@uw.edu.pl>
 Depends: R (>= 3.5.0)
-Packaged: 2026-08-20 05:42:04 UTC; joannajedrzejewska
+Packaged: 2026-08-26 08:47:28 UTC; joannajedrzejewska
 Language: en-US
 Repository: CRAN
-Date/Publication: 2026-08-20 23:02:32 UTC
+Date/Publication: 2026-08-28 14:40:10 UTC
